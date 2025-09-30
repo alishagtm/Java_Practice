@@ -1,0 +1,294 @@
+    Abstraction Assignment
+
+  1. Make any Abstract Class and inherit the abstract methods in Main Class;
+
+
+    abstract class Shape
+   {
+   abstract void draw();
+   }
+
+   // subclass (inheritance from shape)
+   class Square extends Shape
+   {
+   void draw()
+   {
+   System.out.println("Drawing a square ");
+   }
+   }
+
+   public class ShapeDraw
+   {
+   public static void main(String args[])
+   {
+   Square square = new Square();
+
+   square.draw();
+   }
+   }
+
+
+
+2. Make a Calculator Abstarct class, and Abstarct methods. USe those Abstract class and methods in Two different Class; for Integer and Double Calculations. 
+   //try upto here;
+
+     abstract class Calculator
+    {
+   abstract int add(int a, int b);
+   abstract int subtract(int a, int b);
+   abstract int multiply(int a, int b);
+   abstract int divide(int a, int b);
+
+   abstract double add(double c, double d);
+   abstract double subtract(double c, double d);
+   abstract double multiply(double c, double d);
+   abstract double divide(double c, double d);
+    }
+
+   class DoubleIntCal extends Calculator
+   {
+   int add(int a, int b)
+   {
+   return a + b;
+   }
+
+   double add(double c, double d)
+   {
+   return c + d;
+   }
+
+  
+   int subtract(int a, int b)
+   {
+   return a - b;
+   }
+
+   
+   double subtract(double c, double d)
+   {
+   return c - d;
+   }
+
+
+  int multiply(int a, int b)
+  {
+  return a * b;
+   }
+
+  double multiply(double c, double d)
+  {
+  return c * d;
+  }
+
+
+  int divide(int a, int b)
+  {
+  return a / b;
+  }
+
+  double divide(double c, double d)
+  {
+  return c / d;
+
+  }
+
+   }
+
+   public class CalculationOfAbstract
+   {
+   public static void main(String args[])
+   {
+   DoubleIntCal calculator = new DoubleIntCal();
+   
+   // Integer Calculation
+   System.out.println("Integer calculations: ");
+   System.out.println("10 + 5 = " + calculator.add(10, 5));
+   System.out.println("10 - 5 = " + calculator.subtract(10, 5));
+   System.out.println("10 * 5 = " + calculator.multiply(10, 5));
+   System.out.println("10 / 5 = " + calculator.divide(10, 5));
+
+   // Double Calculation
+   System.out.println("Double calculations: ");
+   System.out.println("10 + 5 = " + calculator.add(10, 5));
+   System.out.println("10 - 5 = " + calculator.subtract(10, 5));
+   System.out.println("10 * 5 = " + calculator.multiply(10, 5));
+   System.out.println("10 / 5 = " + calculator.divide(10, 5));
+
+   }
+   }
+
+
+3. Acheive Multiple inheritance using Interface
+
+     interface Game
+     {
+     void football();
+     }
+
+     interface Activity
+     {
+     void jump();
+     }
+  
+     class Ram implements Game, Activity
+
+     {
+     public void football()
+     {
+     System.out.println("Ram is playing football ");
+      }
+
+     public void jump()
+     {
+     System.out.println("Ram is jumping ");
+     }
+     }
+      
+     public class MultipleInterface
+     {
+     public static void main(String args[])
+     {
+     Ram ram = new Ram();
+     ram.football();
+     ram.jump();
+     }
+      }
+
+
+4.   Create an abstract class 'Bank' with an abstract method 'getBalance'. $100, $150 and $200 are deposited in banks A, B and C respectively. 'BankA', 'BankB' and 'BankC' are subclasses of class 'Bank', each having a method named    
+     'getBalance'. Call this method by creating an object of each of the three classes.
+
+  
+      abstract class Bank
+      {
+      abstract int getBalance();
+      }
+  
+      class BankA extends Bank
+      {
+      int getBalance()
+      {
+      return 100;
+       }
+      }
+
+      class BankB extends Bank
+      {
+      int getBalance()
+      {
+       return 150;
+       }
+      }
+      
+      class BankC extends Bank
+      {
+      int getBalance()
+      {
+       return 200;
+       }
+      }
+
+     public class AbstractBank
+     {
+     public static void main(String args[])
+     {
+     BankA banka = new BankA();
+     BankB bankb = new BankB();
+     BankC bankc = new BankC();
+
+     System.out.println("Balance in BankA is: " + banka.getBalance());
+     System.out.println("Balance in BankB is: " + bankb.getBalance());
+     System.out.println("Balance in BankC is: " + bankc.getBalance());
+ 
+     }
+     }
+
+5.   Create a interface Engine, add two methods like changeGear and Speed up.
+     Implement that Engine in Class Vehicle, and run it.
+
+     interface Engine
+    {
+    void changeGear(String gear);
+    void speedUp(String speed);
+    }
+  
+    class Vehicle implements Engine
+    {
+    private String gear;
+    private String speed;
+
+    public Vehicle(String gear, String speed)
+    {
+    this.gear = gear;
+    this.speed = speed;
+    }
+
+    public void changeGear(String gear)
+    {
+    this.gear = gear;
+    System.out.println("Gear changed to: " + this.gear);
+    }
+
+    public void speedUp(String speed)
+    {
+    this.speed = speed;
+    System.out.println("Speed increased to: " + this.speed);
+    }
+    }
+
+    public class InterfaceEngine
+    {
+    public static void main(String args[])
+    {
+    
+    Vehicle vehicle = new Vehicle("5", "50");
+
+    vehicle.changeGear("5");
+    vehicle.speedUp("50");
+    }
+    }
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,290 @@
+  Assignment 3
+  
+  1.    Create a integer array, add some Value using FOR Loop, Print the data of the Array.
+
+        public class Array
+        {
+        public static void main(String args[])
+        {
+        int[] number = new int[5];
+
+        for (int i = 0; i < 5; i++)
+        {
+        number[i] = (i + 1)* 15;
+        }
+      
+        System.out.println("Array values ");
+        
+        for (int num : number)
+        {
+         System.out.println(num);
+         }
+        }
+        }
+       
+
+  2.    Create a String Array Containing 
+	Ram
+	Sita
+	Ravan
+	Hanuman
+	Krishna
+	
+	# Sort the list
+	# find out if the Jesus is Present
+	# remove Ravan and Add Jesus;
+
+      
+        import java.util.Arraylist;
+        import java.util.Collections;
+
+      
+        public class StringArray
+        {
+        public static void main(String args[])
+        {
+        ArrayList <String> name = new ArrayList<>();
+        
+        name.add("Ram");
+        name.add("Sita");
+        name.add("Ravan");
+        name.add("Hanuman");
+        name.add("Krishna");
+
+        Collections.sort(name);
+        System.out.println("Sorted List" + name);
+
+        if (name.contains("Jesus "))
+        {
+        System.out.println("Jesus is present in the list");
+         }
+
+        name.remove("Ravan");
+        name.add("Jesus");
+
+        System.out.println("Updated List " + name);
+
+        }
+        }
+        
+
+	
+  3.	Write a program to read and print elements of array with 5 elements.
+
+        import java.util.Scanner;
+ 
+        public class Elements
+        {
+        public static void main(String args[])
+        {
+
+         int[] number = new int[5];
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Enter 5 number ");
+   
+        for(int i = 0; i < 5; i++)
+        {
+         System.out.println("Enter number " + " : ");
+         number[i] = scanner.nextInt();
+         }
+
+         System.out.println("The elements of array are " );
+
+         for (int i = 0; i < 5; i++)
+         {
+          System.out.println(" Elements " + " : " + number[i]);
+
+          }
+
+    
+         }
+        }
+        
+
+
+  4.	Write a program to find sum of all elements of array containing 10 elements.
+
+
+        import java.util.Scanner;
+
+        public class SumOfElements
+        {
+        public static void main(String args[])
+        {
+
+         int[] number = new int[10];
+
+         Scanner scanner = new Scanner(System.in);
+
+         System.out.println("Enter 10 number ");
+
+         for (int i = 0; i < 10; i++)
+
+         {
+         System.out.println("Enter number " + " : ");
+         number[i] = scanner.nextInt();
+          }
+
+        int sum = 0;
+        for (int i = 0; i < 10; i++)
+        sum += number[i];
+
+        System.out.println("The sum of elements of array is " + sum);
+
+         }
+        }
+
+
+  5.	Write a program to find maximum element of an array containing 12 elements.
+
+        import java.util.Scanner;
+
+        public class MaximumElement
+        {
+        public static void main(String args[])
+        {
+  
+         int[] number = new int[12];
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Enter 12 numbers ");
+
+        for (int i = 0; i < 12; i++)
+        {
+        System.out.println("Enter number " + " : ");
+        number[i] = scanner.nextInt();
+         }
+
+        int max = 0;
+
+       for (int i = 0; i < 12; i++)
+       {
+        if(number[i] > max)
+        {
+         max = number[i];
+        }
+        }
+        System.out.println("The maximum element of an array is " + max);
+         }
+        }
+
+
+  6.	Write a program to display the size of an array.
+
+
+          public class SizeOfArray
+          {
+          public static void main(String args[])
+          {
+          
+          int[] numbers = {7, 10, 12, 20, 15, 9, 25};
+
+          System.out.println("The size of array is " + numbers.length);
+          }
+          }
+
+
+  7.	Write a program to count total number of even and odd elements in an array containing 10 elements.
+
+         import java.util.Scanner;
+       
+         public class OddEven
+         {
+         public static void main(String args[])
+         {
+
+         Scanner scanner = new Scanner(System.in);
+         int[] num = new int[10];
+
+         System.out.println("Enter 10 numbers ");
+
+         for(int i =0; i < 10; i++)
+         {
+         num[i] = scanner.nextInt();
+         }
+
+         int evenCount = 0;
+         int oddCount = 0;
+
+         for(int i = 0; i < 10; i++)
+         {
+         if (num[i] % 2 == 0)
+         {
+         evenCount++;
+          }
+         else
+         {
+         oddCount++;
+          }
+         }
+   
+         System.out.println("The even elements are " + evenCount);
+         System.out.println("The odd elements are " + oddCount);
+
+         scanner.close();
+         }
+         }
+
+
+  8.	Write a program to display the elements of array [10] in reverse order.
+
+         public class ReverseArray
+         {
+         public static void main(String args[])
+         {
+    
+         int[] num = {5, 10, 20, 25, 35, 40, 55, 60, 75, 90};
+
+         System.out.println("Array elements in reversed order ");
+
+         for (int i = num.length - 1; i >= 0; i--)
+         {
+         System.out.println("The reverse array is " + num[i]);
+         }
+         }
+         }
+
+
+  9.	Write a program to declare an array[12] and assign integer value to it and search an element entered by user to find whether it exists or not.
+  
+        import java.util.Scanner;
+
+        public class ArraySearch
+        {
+        public static void main(String args[])
+        {
+
+        int[] num = {5, 10, 15, 20, 25, 30, 35,40, 45, 50, 55, 60};
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Enter the search number for array ");
+
+        int searchValue = scanner.nextInt();
+
+        Boolean found = false;
+
+        for(int i = 0; i < num.length ; i++)
+        {
+        if (num[i] == searchValue)
+        {
+        found = true;
+        break;
+        }
+        }
+  
+       if (found)
+       {
+       System.out.println("The number " + searchValue + " exist in the array ");
+       }
+       else
+        {
+         System.out.println("The number " + searchValue + " doesn't exist in the array ");
+        }
+        scanner.close();
+         }
+	}
+     
